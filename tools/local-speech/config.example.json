@@ -1,0 +1,1 @@
+{"model_path":"models/large-v3","model_revision":"edaa852ec7e145841d8ffdb056a99866b5f0a478","device":"cuda","compute_type":"float16","language":"ru","beam_size":5,"initial_prompt":"","idle_unload_seconds":120}
